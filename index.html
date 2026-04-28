@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pinky Accessories Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <button onclick="showPage('home')">🏠 Beranda</button>
+        <button onclick="showPage('shop')">🛍️ Toko</button>
+    </div>
+
+    <div id="home" class="page active">
+        <h1 class="title">🌸 Selamat Datang di Pinky Accessories 🌸</h1>
+        <p class="desc">Temukan aksesoris lucu, cantik dan kekinian yang siap melengkapi gayamu setiap hari 💕</p>
+        <button onclick="showPage('shop')" class="start-btn">Mulai Belanja</button>
+    </div>
+
+    <div id="shop" class="page">
+        <h1 class="title">🛍️ Produk Kami</h1>
+
+        <div class="container">
+
+            <!-- Produk -->
+            <div class="products">
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\kalung.jpg" onclick="preview(this.src)">
+                    <h3>Kalung</h3>
+                    <p>Rp 20.000</p>
+                    <button onclick="addToCart('Kalung',20000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\gelang.avif" onclick="preview(this.src)">
+                    <h3>Gelang lucu</h3>
+                    <p>Rp 15.000</p>
+                    <button onclick="addToCart('Gelang lucu',15000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\anting.jpg" onclick="preview(this.src)">
+                    <h3>Anting butterfly</h3>
+                    <p>Rp 10.000</p>
+                    <button onclick="addToCart('Anting butterfly',10000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\bando.jpg" onclick="preview(this.src)">
+                    <h3>Bando lucu</h3>
+                    <p>Rp 15.000</p>
+                    <button onclick="addToCart('Bando',15000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\jepitan rambut.jpg" onclick="preview(this.src)">
+                    <h3>Jepitan rambut</h3>
+                    <p>Rp 8.000</p>
+                    <button onclick="addToCart('Jepitan rambut',8000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\ikat rambut.avif" onclick="preview(this.src)">
+                    <h3>Ikat rambut</h3>
+                    <p>Rp 8.000</p>
+                    <button onclick="addToCart('Ikat rambut',8000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\kacamata anti radiasi.jpg" onclick="preview(this.src)">
+                    <h3>kacamata anti radiasi</h3>
+                    <p>Rp 10.000</p>
+                    <button onclick="addToCart('kacamata anti radiasi',10000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\jam tangan.webp" onclick="preview(this.src)">
+                    <h3>jam tangan style</h3>
+                    <p>Rp 25.000</p>
+                    <button onclick="addToCart('jam tangan style',25000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\gantungan kunci.jpeg" onclick="preview(this.src)">
+                    <h3>gantungan kunci </h3>
+                    <p>Rp 17.000</p>
+                    <button onclick="addToCart('gantungan kunci',17000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\strap phone.jpg" onclick="preview(this.src)">
+                    <h3>strap phone</h3>
+                    <p>Rp 15.000</p>
+                    <button onclick="addToCart('strap phone',15000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\case phone.avif" onclick="preview(this.src)">
+                    <h3>case phone</h3>
+                    <p>Rp 25.000</p>
+                    <button onclick="addToCart('case phone',25000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\pin lucu.jpg" onclick="preview(this.src)">
+                    <h3>1 set pin lucu</h3>
+                    <p>Rp 15.000</p>
+                    <button onclick="addToCart('1 set pin lucu',15000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\tas.jpg" onclick="preview(this.src)">
+                    <h3>tas lucu</h3>
+                    <p>Rp 30.000</p>
+                    <button onclick="addToCart('tas',30000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\ikat pinggang.jpg" onclick="preview(this.src)">
+                    <h3>ikat pinggang</h3>
+                    <p>Rp 30.000</p>
+                    <button onclick="addToCart('ikat pinggang',30000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\dompet.jpg" onclick="preview(this.src)">
+                    <h3>dompet karakter</h3>
+                    <p>Rp 27.000</p>
+                    <button onclick="addToCart('dompet karakter',27000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\tumbler.jpeg" onclick="preview(this.src)">
+                    <h3>tumbler</h3>
+                    <p>Rp 55.000</p>
+                    <button onclick="addToCart('tumbler',55000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\buku.jpg" onclick="preview(this.src)">
+                    <h3>buku binder</h3>
+                    <p>Rp 20.000</p>
+                    <button onclick="addToCart('buku binder',20000)">Tambah</button>
+                </div>
+
+                <div class="card">
+                    <img src="c:\Users\sman1sragen\Documents\el salza\tempat pensil.jpg" onclick="preview(this.src)">
+                    <h3>tempat pensil</h3>
+                    <p>Rp 30.000</p>
+                    <button onclick="addToCart('tempat pensil',30000)">Tambah</button>
+                </div>
+            </div>
+
+            <!-- Keranjang -->
+            <div class="cart">
+                <h2>🛒 Keranjang</h2>
+                <ul id="cart-list"></ul>
+                <h3>Total: Rp <span id="total">0</span></h3>
+                <button onclick="checkout()">Checkout</button>
+            </div>
+
+            <div id="checkout-form" style="display:none;">
+                <h2>Form Checkout</h2>
+                <input type="text" id="nama" placeholder="Nama"><br><br>
+                <input type="text" id="alamat" placeholder="Alamat"><br><br>
+                <button onclick="prosesCheckout()">Kirim Pesanan</button>
+            </div>
+
+        </div>
+    </div>
+
+         <!-- Popup -->
+          <div id="popup" onclick="closePopup()">
+            <img id="popup-img">
+        </div>
+             
+            <!--Halaman Thanks-->
+            <div id="thanks" class="page">
+                <h1>💖 Terima Kasih Sudah Belanja 💖</h1>
+                <p>Pesanan kamu sedang diproses 🎀</p>
+                <button onclick="showPage('home')">Kembali ke Beranda</button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
